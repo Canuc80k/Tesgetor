@@ -75,3 +75,5 @@ Take a look at our example files in step 3 for better understanding.
 <br/>
 
 ## [Common Q & A](https://docs.google.com/document/d/1w9JIjzzNQg1ZDh0nMADl1f9dTTImvJUBrhCzo2S_EGM/edit?usp=sharing)
+
+Vietnamese lessons on competitive programming: [Canuc80k CP](https://cp.canuc80k.com/), part of [Canuc80k Wiki](https://canuc80k.com/).
